@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MG Glomo – Digital Services by Manikant Maurya</title>
+  <meta name="description" content="MG Glomo – Website Build, Storefront/E-Commerce, Local Assistance & Delivery services. Created by Manikant Maurya, Patna." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ==================== TOP BAR ==================== -->
+<header class="topbar" id="topbar">
+  <div class="topbar__inner">
+    <a href="#home" class="topbar__brand">MG Glomo</a>
+
+    <nav class="topbar__nav" id="mainNav">
+      <a href="#home" class="topbar__link topbar__link--active" data-lang-key="nav_home">Home</a>
+      <a href="#services" class="topbar__link" data-lang-key="nav_services">Services</a>
+      <a href="#tracking" class="topbar__link" data-lang-key="nav_tracking">PIN Tracker</a>
+      <a href="#booking" class="topbar__link" data-lang-key="nav_booking">Booking</a>
+      <a href="#contact" class="topbar__link" data-lang-key="nav_contact">Contact</a>
+
+      <div class="topbar__lang">
+        <button class="lang-btn lang-btn--active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="hi">हिं</button>
+        <button class="lang-btn" data-lang="bho">भोज</button>
+      </div>
+    </nav>
+
+    <button class="topbar__hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ==================== HERO ==================== -->
+<section class="hero" id="home">
+  <div class="hero__content fade-in">
+    <p class="hero__badge" data-lang-key="hero_badge">Digital Solutions — Made Local</p>
+    <h1 class="hero__title">
+      <span data-lang-key="hero_title_1">Your Trusted Partner for</span><br/>
+      <span data-lang-key="hero_title_2">Digital Growth</span>
+    </h1>
+    <p class="hero__subtitle" data-lang-key="hero_subtitle">
+      We build modern websites, set up online stores, and deliver local assistance — right from Paliganj, Patna to the world.
+    </p>
+
+    <div class="hero__cta-group">
+      <a href="#booking" class="btn btn--primary" data-lang-key="hero_cta_book">📩 Book Now</a>
+      <a href="https://wa.me/919334957500?text=Hi%20MG%20Glomo%2C%20I%20need%20help!" target="_blank" rel="noopener" class="btn btn--secondary" data-lang-key="hero_cta_whatsapp">💬 WhatsApp Us</a>
+    </div>
+
+    <!-- PIN Status Box -->
+    <div class="pin-box">
+      <span class="pin-box__label" data-lang-key="pin_label">Start PIN → End PIN</span>
+      <div class="pin-box__digits">
+        <div class="pin-digit active" id="pin-start-1">0</div>
+        <div class="pin-digit active" id="pin-start-2">7</div>
+        <div class="pin-digit active" id="pin-start-3">2</div>
+        <div class="pin-digit active" id="pin-start-4">5</div>
+        <span class="pin-box__separator">→</span>
+        <div class="pin-digit" id="pin-end-1">9</div>
+        <div class="pin-digit" id="pin-end-2">1</div>
+        <div class="pin-digit" id="pin-end-3">3</div>
+        <div class="pin-digit" id="pin-end-4">8</div>
+      </div>
+      <div class="pin-status">
+        <span class="pin-status-step is-active" data-lang-key="status_assigned">Assigned</span>
+        <span class="pin-status-step" data-lang-key="status_inprogress">In Progress</span>
+        <span class="pin-status-step" data-lang-key="status_completed">Completed</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SERVICES ==================== -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="section__header fade-in">
+      <p class="section__tag" data-lang-key="services_tag">What We Offer</p>
+      <h2 class="section__title" data-lang-key="services_title">Our Services</h2>
+      <p class="section__desc" data-lang-key="services_desc">Modern solutions tailored for local businesses and individuals.</p>
+    </div>
+
+    <div class="services-grid">
+      <!-- Card 1 -->
+      <div class="service-card fade-in">
+        <div class="service-card__icon">🌐</div>
+        <h3 class="service-card__title" data-lang-key="svc_1_title">Website Build</h3>
+        <p class="service-card__desc" data-lang-key="svc_1_desc">Custom, responsive websites designed to represent your brand professionally and convert visitors into customers.</p>
+        <div class="service-card__actions">
+          <a href="#booking" class="btn btn--primary btn--sm" data-lang-key="btn_book">Book Now</a>
+          <a href="https://wa.me/919334957500?text=Hi%20MG%20Glomo%2C%20I%20want%20a%20website%20built!" target="_blank" rel="noopener" class="btn btn--secondary btn--sm">WhatsApp</a>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="service-card fade-in">
+        <div class="service-card__icon">🛒</div>
+        <h3 class="service-card__title" data-lang-key="svc_2_title">Storefront / E-Commerce</h3>
+        <p class="service-card__desc" data-lang-key="svc_2_desc">Set up your online store with product listings, secure payments, and order management — ready to sell anywhere.</p>
+        <div class="service-card__actions">
+          <a href="#booking" class="btn btn--primary btn--sm" data-lang-key="btn_book">Book Now</a>
+          <a href="https://wa.me/919334957500?text=Hi%20MG%20Glomo%2C%20I%20want%20an%20online%20store!" target="_blank" rel="noopener" class="btn btn--secondary btn--sm">WhatsApp</a>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="service-card fade-in">
+        <div class="service-card__icon">🚚</div>
+        <h3 class="service-card__title" data-lang-key="svc_3_title">Local Assistance &amp; Delivery</h3>
+        <p class="service-card__desc" data-lang-key="svc_3_desc">On-ground support and delivery coordination across Patna and surrounding areas for hassle-free operations.</p>
+        <div class="service-card__actions">
+          <a href="#booking" class="btn btn--primary btn--sm" data-lang-key="btn_book">Book Now</a>
+          <a href="https://wa.me/919334957500?text=Hi%20MG%20Glomo%2C%20I%20need%20local%20assistance!" target="_blank" rel="noopener" class="btn btn--secondary btn--sm">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== TRACKING ==================== -->
+<section class="section track-section" id="tracking">
+  <div class="container">
+    <div class="section__header fade-in">
+      <p class="section__tag" data-lang-key="track_tag">Track Your Order</p>
+      <h2 class="section__title" data-lang-key="track_title">PIN Tracker</h2>
+      <p class="section__desc" data-lang-key="track_desc">Enter your Start PIN and End PIN to check the current status of your order or service request.</p>
+    </div>
+
+    <form class="booking-form fade-in" id="trackForm" style="max-width:480px;">
+      <div class="form-row">
+        <div class="form-group">
+          <label data-lang-key="label_start_pin">Start PIN</label>
+          <input type="text" id="trackStart" maxlength="4" placeholder="e.g. 0725" pattern="[0-9]{4}" required />
+        </div>
+        <div class="form-group">
+          <label data-lang-key="label_end_pin">End PIN</label>
+          <input type="text" id="trackEnd" maxlength="4" placeholder="e.g. 9138" pattern="[0-9]{4}" required />
+        </div>
+      </div>
+      <button type="submit" class="btn btn--primary btn--full" data-lang-key="btn_track">🔍 Track Status</button>
+    </form>
+
+    <div class="track-grid" id="trackResults" style="margin-top:2rem;"></div>
+  </div>
+</section>
+
+<!-- ==================== BOOKING FORM ==================== -->
+<section class="section" id="booking">
+  <div class="container">
+    <div class="section__header fade-in">
+      <p class="section__tag" data-lang-key="book_tag">Get Started</p>
+      <h2 class="section__title" data-lang-key="book_title">Book a Service</h2>
+      <p class="section__desc" data-lang-key="book_desc">Fill in your details below and we'll generate a unique PIN pair — then connect you on WhatsApp instantly.</p>
+    </div>
+
+    <form class="booking-form fade-in" id="bookingForm">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="bookName" data-lang-key="label_name">Your Name</label>
+          <input type="text" id="bookName" placeholder="Manikant" required />
+        </div>
+        <div class="form-group">
+          <label for="bookPhone" data-lang-key="label_phone">Phone Number</label>
+          <input type="tel" id="bookPhone" placeholder="+91 9XXXX XXXXX" required />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="bookService" data-lang-key="label_service">Service Required</label>
+        <select id="bookService" required>
+          <option value="" data-lang-key="opt_select">— Select a service —</option>
+          <option value="Website Build" data-lang-key="opt_website">Website Build</option>
+          <option value="Storefront / E-Commerce" data-lang-key="opt_store">Storefront / E-Commerce</option>
+          <option value="Local Assistance & Delivery" data-lang-key="opt_local">Local Assistance &amp; Delivery</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="bookArea" data-lang-key="label_area">Your Area / City</label>
+        <input type="text" id="bookArea" placeholder="Patna, Bihar" />
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="pinStartGen" data-lang-key="label_gen_start">Generated Start PIN</label>
+          <input type="text" id="pinStartGen" readonly placeholder="Auto-generated" />
+        </div>
+        <div class="form-group">
+          <label for="pinEndGen" data-lang-key="label_gen_end">Generated End PIN</label>
+          <input type="text" id="pinEndGen" readonly placeholder="Auto-generated" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="bookNotes" data-lang-key="label_notes">Additional Notes (Optional)</label>
+        <textarea id="bookNotes" placeholder="Any extra details..."></textarea>
+      </div>
+
+      <button type="submit" class="btn btn--primary btn--full" data-lang-key="btn_submit">✅ Submit &amp; Open WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<!-- ==================== CONTACT / FOOTER ==================== -->
+<footer class="footer" id="contact">
+  <div class="container">
+    <div class="footer__brand">MG Glomo</div>
+
+    <p class="footer__info">Created by <strong>Manikant Maurya</strong></p>
+    <p class="footer__info">Murarchak, Paliganj, Patna – 801110, Bihar, India</p>
+
+    <div class="footer__links">
+      <a href="tel:+919334957500" class="footer__link">📞 9334957500</a>
+      <a href="https://wa.me/919334957500" target="_blank" rel="noopener" class="footer__link">💬 WhatsApp</a>
+      <a href="#home" class="footer__link">⬆ Back to Top</a>
+    </div>
+
+    <p class="footer__contact">Email: mgglomo&#64;example.com</p>
+    <p class="footer__copy">© 2025 MG Glomo. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ==================== JAVASCRIPT ==================== -->
+<script>
+/* ===========================
+   Language Data
+   =========================== */
+const i18n = {
+  en: {
+    nav_home: "Home", nav_services: "Services", nav_tracking: "PIN Tracker", nav_booking: "Booking", nav_contact: "Contact",
+    hero_badge: "Digital Solutions — Made Local",
+    hero_title_1: "Your Trusted Partner for", hero_title_2: "Digital Growth",
+    hero_subtitle: "We build modern websites, set up online stores, and deliver local assistance — right from Paliganj, Patna to the world.",
+    hero_cta_book: "📩 Book Now", hero_cta_whatsapp: "💬 WhatsApp Us",
+    pin_label: "Start PIN → End PIN",
+    status_assigned: "Assigned", status_inprogress: "In Progress", status_completed: "Completed",
+    services_tag: "What We Offer", services_title: "Our Services", services_desc: "Modern solutions tailored for local businesses and individuals.",
+    svc_1_title: "Website Build", svc_1_desc: "Custom, responsive websites designed to represent your brand professionally and convert visitors into customers.",
+    svc_2_title: "Storefront / E-Commerce", svc_2_desc: "Set up your online store with product listings, secure payments, and order management — ready to sell anywhere.",
+    svc_3_title: "Local Assistance & Delivery", svc_3_desc: "On-ground support and delivery coordination across Patna and surrounding areas for hassle-free operations.",
+    btn_book: "Book Now",
+    track_tag: "Track Your Order", track_title: "PIN Tracker", track_desc: "Enter your Start PIN and End PIN to check the current status of your order or service request.",
+    label_start_pin: "Start PIN", label_end_pin: "End PIN", btn_track: "🔍 Track Status",
+    book_tag: "Get Started", book_title: "Book a Service", book_desc: "Fill in your details below and we'll generate a unique PIN pair — then connect you on WhatsApp instantly.",
+    label_name: "Your Name", label_phone: "Phone Number", label_service: "Service Required", label_area: "Your Area / City",
+    label_gen_start: "Generated Start PIN", label_gen_end: "Generated End PIN", label_notes: "Additional Notes (Optional)",
+    opt_select: "— Select a service —", opt_website: "Website Build", opt_store: "Storefront / E-Commerce", opt_local: "Local Assistance & Delivery",
+    btn_submit: "✅ Submit & Open WhatsApp",
+    no_results: "No matching records found."
+  },
+  hi: {
+    nav_home: "होम", nav_services: "सेवाएँ", nav_tracking: "PIN ट्रैकर", nav_booking: "बुकिंग", nav_contact: "संपर्क",
+    hero_badge: "डिजिटल समाधान — स्थानीय स्तर पर",
+    hero_title_1: "आपका विश्वसनीय साथी", hero_title_2: "डिजिटल विकास के लिए",
+    hero_subtitle: "हम आधुनिक वेबसाइट बनाते हैं, ऑनलाइन स्टोर सेटअप करते हैं, और स्थानीय सहायता प्रदान करते हैं — पलिगंज, पटना से पूरी दुनिया तक।",
+    hero_cta_book: "📩 अभी बुक करें", hero_cta_whatsapp: "💬 WhatsApp करें",
+    pin_label: "शुरू PIN → अंत PIN",
+    status_assigned: "सौंपा गया", status_inprogress: "प्रगति में", status_completed: "पूर्ण",
+    services_tag: "हम क्या प्रदान करते हैं", services_title: "हमारी सेवाएँ", services_desc: "स्थानीय व्यवसायों और व्यक्तियों के लिए आधुनिक समाधान।",
+    svc_1_title: "वेबसाइट निर्माण", svc_1_desc: "कस्टम, रिस्पॉन्सिव वेबसाइट जो आपके ब्रांड को पेशेवर रूप से दर्शाती हैं।",
+    svc_2_title: "स्टोरफ्रंट / ई-कॉमर्स", svc_2_desc: "उत्पाद सूची, सुरक्षित भुगतान और ऑर्डर प्रबंधन के साथ अपनी ऑनलाइन स्टोर सेटअप करें।",
+    svc_3_title: "स्थानीय सहायता और डिलीवरी", svc_3_desc: "पटना और आसपास के क्षेत्रों में हबहत मंच और डिलीवरी समन्वय।",
+    btn_book: "बुक करें",
+    track_tag: "अपना ऑर्डर ट्रैक करें", track_title: "PIN ट्रैकर", track_desc: "अपने ऑर्डर की वर्तमान स्थिति जाँचने के लिए शुरू और अंत PIN दर्ज करें।",
+    label_start_pin: "शुरू PIN", label_end_pin: "अंत PIN", btn_track: "🔍 स्थिति देखें",
+    book_tag: "शुरू करें", book_title: "सेवा बुक करें", book_desc: "नीचे अपनी जानकारी भरें और हम एक अनूठा PIN जोड़ा बनाएंगे — फिर तुरंत WhatsApp पर जुड़ेंगे।",
+    label_name: "आपका नाम", label_phone: "फ़ोन नंबर", label_service: "आवश्यक सेवा", label_area: "आपका क्षेत्र / शहर",
+    label_gen_start: "बनाई गई शुरू PIN", label_gen_end: "बनाई गई अंत PIN", label_notes: "अतिरिक्त नोट (वैकल्पिक)",
+    opt_select: "— सेवा चुनें —", opt_website: "वेबसाइट निर्माण", opt_store: "स्टोरफ्रंट / ई-कॉमर्स", opt_local: "स्थानीय सहायता और डिलीवरी",
+    btn_submit: "✅ सबमिट करें और WhatsApp खोलें",
+    no_results: "कोई मिलान करने वाला रिकॉर्ड नहीं मिला।"
+  },
+  bho: {
+    nav_home: "घर", nav_services: "सेवा लोगी", nav_tracking: "PIN ट्रैकर", nav_booking: "बकिंग", nav_contact: "सम्पर्क",
+    hero_badge: "डिजिटल समाधान — देसी तरीका",
+    hero_title_1: "आबक डिजिटल बढ़त खातिर", hero_title_2: "विश्वासपात्र साझेदार",
+    hero_subtitle: "अहाँ आधुनिक वेबसाइट बनबैत अछि, ऑनलाइन स्टोर सेट अप करबैत अछि, आ पलिगंज, पटना सँ दुनिया मे स्थानीय मदद दैत अछि।",
+    hero_cta_book: "📩 अबहि बुक करेब", hero_cta_whatsapp: "💬 WhatsApp करू",
+    pin_label: "शुरु PIN → समाप्त PIN",
+    status_assigned: "देला गेल", status_inprogress: "जारी अछि", status_completed: "समाप्त",
+    services_tag: "अहाँ के किनक चाहित अछि", services_title: "अहाँक सेवा लोगी", services_desc: "देसी बिज़नेस आ व्यक्ति लेल आधुनिक समाधान।",
+    svc_1_title: "वेबसाइट निर्माण", svc_1_desc: "कस्टम, रिस्पॉन्सिव वेबसाइट जे अहाँक ब्रांड क पेशेवर रूप मे दिखाबैत अछि।",
+    svc_2_title: "स्टोरफ्रंट / ई-कॉमर्स", svc_2_desc: "उत्पाद सूची, सुरक्षित भुगतान आ ऑर्डर प्रबंधन सँ अपने ऑनलाइन स्टोर सेट अप करू।",
+    svc_3_title: "स्थानीय मदद आ डिलीवरी", svc_3_desc: "पटना आ आसपास के क्षेत्र मे हबहत प्लेटफार्म आ डिलीवरी समन्वय।",
+    btn_book: "बुक करेब",
+    track_tag: "अहाँक ऑर्डर ट्रैक करू", track_title: "PIN ट्रैकर", track_desc: "अहाँक ऑर्डर क हालत देखबाक खातिर शुरु आ समाप्त PIN डारू।",
+    label_start_pin: "शुरु PIN", label_end_pin: "समाप्त PIN", btn_track: "🔍 हालत देखू",
+    book_tag: "शुरु करू", book_title: "सेवा बुक करेब", book_desc: "निचे अपन जानकारी भरू आ अहाँक खातिर एगो विशेष PIN जोड़ी बनबौल जाइत अछि।",
+    label_name: "अहाँक नाम", label_phone: "फ़ोन नंबर", label_service: "चाहित सेवा", label_area: "अहाँक क्षेत्र / शहर",
+    label_gen_start: "बनल शुरु PIN", label_gen_end: "बनल समाप्त PIN", label_notes: "अतिरिक्त نوٹ (वैकल्पिक)",
+    opt_select: "— सेवा चुनु —", opt_website: "वेबसाइट निर्माण", opt_store: "स्टोरफ्रंट / ई-कॉमर्स", opt_local: "स्थानीय मदद आ डिलीवरी",
+    btn_submit: "✅ सबमिट करू आ WhatsApp खोलू",
+    no_results: "कोई मिलैत रिकॉर्ड नहि भेटल।"
+  }
+};
+
+/* ===========================
+   Language Switcher
+   =========================== */
+let currentLang = 'en';
+
+function applyLanguage(lang) {
+  const dict = i18n[lang];
+  if (!dict) return;
+  document.querySelectorAll('[data-lang-key]').forEach(el => {
+    const key = el.getAttribute('data-lang-key');
+    if (dict[key] !== undefined) el.textContent = dict[key];
+  });
+  currentLang = lang;
+  document.querySelectorAll('.lang-btn').forEach(btn => {
+    btn.classList.toggle('lang-btn--active', btn.dataset.lang === lang);
+  });
+}
+
+document.querySelectorAll('.lang-btn').forEach(btn => {
+  btn.addEventListener('click', () => applyLanguage(btn.dataset.lang));
+});
+
+/* ===========================
+   Mobile Menu
+   =========================== */
+const hamburger = document.getElementById('hamburger');
+const mainNav = document.getElementById('mainNav');
+
+hamburger.addEventListener('click', () => {
+  mainNav.classList.toggle('open');
+});
+
+// Close menu when clicking a nav link
+mainNav.querySelectorAll('.topbar__link').forEach(link => {
+  link.addEventListener('click', () => mainNav.classList.remove('open'));
+});
+
+/* ===========================
+   Active nav highlight on scroll
+   =========================== */
+const sections = document.querySelectorAll('section[id], footer[id]');
+const navLinks = document.querySelectorAll('.topbar__link[data-lang-key^="nav_"]');
+
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(section => {
+    const sectionTop = section.offsetTop - 100;
+    if (pageYOffset >= sectionTop) current = section.id;
+  });
+  navLinks.forEach(link => {
+    const href = link.getAttribute('href').replace('#', '');
+    link.classList.toggle('topbar__link--active', href === current);
+  });
+});
+
+/* ===========================
+   Generate random 4-digit PIN
+   =========================== */
+function generatePIN() {
+  return String(Math.floor(1000 + Math.random() * 9000));
+}
+
+/* ===========================
+   Track Form Logic
+   =========================== */
+// Demo PIN database
+const demoPINs = [
+  { start: '0725', end: '9138', status: 'completed' },
+  { start: '1234', end: '5678', status: 'in-progress' },
+  { start: '3456', end: '7890', status: 'assigned' },
+  { start: '2024', end: '2025', status: 'completed' },
+  { start: '1111', end: '2222', status: 'in-progress' },
+];
+
+document.getElementById('trackForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const start = document.getElementById('trackStart').value.trim();
+  const end = document.getElementById('trackEnd').value.trim();
+  const results = document.getElementById('trackResults');
+  results.innerHTML = '';
+
+  const match = demoPINs.filter(p => p.start === start && p.end === end);
+
+  if (match.length === 0) {
+    results.innerHTML = `<p style="color:var(--text-muted);grid-column:1/-1;text-align:center;padding:2rem;">${i18n[currentLang].no_results}</p>`;
+    return;
+  }
+
+  match.forEach(item => {
+    const card = document.createElement('div');
+    card.className = 'track-card';
+    const statusLabel = i18n[currentLang]['status_' + item.status.replace('-', '')] || item.status;
+    const statusClass = item.status === 'in-progress' ? 'in-progress' : item.status;
+    card.innerHTML = `
+      <div class="track-card__pin">${item.start} → ${item.end}</div>
+      <span class="track-card__status ${statusClass}">${statusLabel}</span>
+    `;
+    results.appendChild(card);
+  });
+});
+
+/* ===========================
+   Booking Form Logic
+   =========================== */
+document.getElementById('bookingForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById('bookName').value.trim();
+  const phone = document.getElementById('bookPhone').value.trim();
+  const service = document.getElementById('bookService').value;
+  const area = document.getElementById('bookArea').value.trim();
+  const notes = document.getElementById('bookNotes').value.trim();
+
+  // Auto-generate PINs
+  const pinStart = generatePIN();
+  const pinEnd = generatePIN();
+
+  document.getElementById('pinStartGen').value = pinStart;
+  document.getElementById('pinEndGen').value = pinEnd;
+
+  // Build WhatsApp message
+  const msg = encodeURIComponent(
+    `*New Booking — MG Glomo*\n\n` +
+    `👤 Name: ${name}\n` +
+    `📞 Phone: ${phone}\n` +
+    `🛠️ Service: ${service}\n` +
+    `📍 Area: ${area || 'N/A'}\n` +
+    `🔢 Start PIN: ${pinStart}\n` +
+    `🔢 End PIN: ${pinEnd}\n` +
+    `📝 Notes: ${notes || 'None'}`
+  );
+
+  // Save inquiry locally
+  saveInquiry({ name, phone, service, area, pinStart, pinEnd, notes, timestamp: new Date().toISOString() });
+
+  // Open WhatsApp
+  window.open(`https://wa.me/919334957500?text=${msg}`, '_blank');
+});
+
+/* ===========================
+   Save Inquiry to inquiries.json via fetch
+   =========================== */
+function saveInquiry(data) {
+  fetch('/api/inquiry', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(data)
+  }).catch(() => {
+    console.log('Inquiry saved locally:', JSON.stringify(data, null, 2));
+  });
+}
+
+/* ===========================
+   Scroll Reveal Animation
+   =========================== */
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.15 });
+
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+/* ===========================
+   Animate hero digits on load
+   =========================== */
+window.addEventListener('load', () => {
+  const digits = ['0','7','2','5','9','1','3','8'];
+  const digitEls = document.querySelectorAll('.pin-digit');
+  let idx = 0;
+  const interval = setInterval(() => {
+    if (idx >= digits.length) { clearInterval(interval); return; }
+    const el = digitEls[idx];
+    if (el) {
+      // Brief random scramble before settling
+      let count = 0;
+      const scramble = setInterval(() => {
+        el.textContent = Math.floor(Math.random() * 10);
+        count++;
+        if (count > 8) {
+          clearInterval(scramble);
+          el.textContent = digits[idx];
+        }
+      }, 60);
+    }
+    idx++;
+  }, 150);
+});
+</script>
+
+</body>
+</html>
